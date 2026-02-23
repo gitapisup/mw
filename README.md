@@ -1,33 +1,32 @@
-# Project Documentation
+# M.W. TIMMERMAN - Contact Page
 
-## Overview
-This project provides a comprehensive set of tools for managing and interacting with GitHub repositories.
+A professional contact card website for M.W. TIMMERMAN services.
+
+## Services
+- **HOUTWERK** (Woodwork)
+- **BETONWERK** (Concrete Work)
+- **KLUSJESMAN** (Handyman Services)
 
 ## Features
-- User Authentication
-- Repository Management
-- Issue Tracking
+- Responsive design that works on all devices
+- Clean, professional contact card
+- Direct contact links (phone, email, website)
+- Professional styling with custom colors
 
-## Installation
-To install the project, run the following command:
+## Files
+- `index.html` - Main contact page
+- `logo.jpg` - Company logo
+- `README.md` - This file
+- `.gitignore` - Git configuration
 
-```bash
-pip install your-package-name
-```
+## Contact Information
+- 📞 Phone: +31 6 00 00 00 00
+- ✉️ Email: info@mwtimmerman.nl
+- 🌐 Website: www.mwtimmerman.nl
+- 📍 Address: Twój Adres, 1000 AA Miasto
 
-## Usage
-After installation, you can use the various features provided by this library:
-
-```python
-# Example usage
-from your_package import GitHubManager
-
-manager = GitHubManager()
-manager.authenticate("your_token")
-```
-
-## Contributing
-We welcome contributions! Please follow the guidelines outlined in CONTRIBUTING.md.
+## How to Use
+Simply open `index.html` in any web browser. The page is self-contained with all styling included.
 
 ## License
-This project is licensed under the MIT License. See LICENSE for more details.
+Private use only.
